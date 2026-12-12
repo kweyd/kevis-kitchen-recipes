@@ -407,6 +407,15 @@
       }
     },
     {
+      "id": "heidelbeer-skyr-bowl",
+      "version": 1,
+      "image": "images/heidelbeer-skyr-bowl.jpg",
+      "languages": {
+        "de": "recipes/de/heidelbeer-skyr-bowl.json",
+        "en": "recipes/en/heidelbeer-skyr-bowl.json"
+      }
+    },
+    {
       "id": "huhnersuppe",
       "version": 2,
       "image": "images/huhnersuppe.jpg",
