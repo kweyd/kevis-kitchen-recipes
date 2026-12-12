@@ -1,0 +1,100 @@
+{
+  "id": "erdbeer-bananen-quark",
+  "version": 1,
+  "title": "Strawberry-banana quark",
+  "summary": "Protein-rich breakfast with strawberries, bananas and almond butter",
+  "emoji": "🍌",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 321,
+    "protein": 34,
+    "fat": 7,
+    "carbs": 33
+  },
+  "ingredients": [
+    {
+      "name": "low-fat curd cheese",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Strawberries",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "banana",
+      "amount": 70,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Almond paste",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "name": "water",
+      "amount": 30,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Stir the quark with a little water until smooth.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Cut strawberries, slice banana and spread with almond butter on the quark.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
