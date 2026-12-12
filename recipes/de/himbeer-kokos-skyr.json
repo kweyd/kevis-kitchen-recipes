@@ -1,0 +1,85 @@
+{
+  "id": "himbeer-kokos-skyr",
+  "version": 1,
+  "title": "Himbeer-Kokos-Skyr",
+  "summary": "Proteinreiches Frühstück mit Kokos und Himbeeren",
+  "emoji": "🥥",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 356,
+    "protein": 34,
+    "fat": 12,
+    "carbs": 29
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Himbeeren",
+      "amount": 120,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Kokosraspeln",
+      "amount": 15,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 10,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Himbeeren leicht zerdrücken und unter den Skyr ziehen.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Mit Kokosraspeln und Haferflocken garnieren.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
