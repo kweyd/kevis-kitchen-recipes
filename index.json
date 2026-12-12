@@ -2,6 +2,15 @@
   "version": 2,
   "recipes": [
     {
+      "id": "apfel-zimt-overnight-oats",
+      "version": 1,
+      "image": "images/apfel-zimt-overnight-oats.jpg",
+      "languages": {
+        "de": "recipes/de/apfel-zimt-overnight-oats.json",
+        "en": "recipes/en/apfel-zimt-overnight-oats.json"
+      }
+    },
+    {
       "id": "beef-wellington",
       "version": 2,
       "image": "images/beef-wellington.jpg",
