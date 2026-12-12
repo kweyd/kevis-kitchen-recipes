@@ -506,6 +506,15 @@
       }
     },
     {
+      "id": "mango-vanille-quark",
+      "version": 1,
+      "image": "images/mango-vanille-quark.jpg",
+      "languages": {
+        "de": "recipes/de/mango-vanille-quark.json",
+        "en": "recipes/en/mango-vanille-quark.json"
+      }
+    },
+    {
       "id": "mie-nudelsalt",
       "version": 2,
       "image": "images/mie-nudelsalt.jpg",
