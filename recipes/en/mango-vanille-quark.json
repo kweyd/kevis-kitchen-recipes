@@ -1,0 +1,96 @@
+{
+  "id": "mango-vanille-quark",
+  "version": 1,
+  "title": "Mango vanilla quark",
+  "summary": "Protein-rich vanilla quark with mango",
+  "emoji": "🥭",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 327,
+    "protein": 37,
+    "fat": 8,
+    "carbs": 28
+  },
+  "ingredients": [
+    {
+      "name": "Low-fat cottage cheese",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "mango",
+      "amount": 120,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Pumpkin seeds",
+      "amount": 15,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "vanilla",
+      "amount": 3,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "water",
+      "amount": 30,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Stir the quark with vanilla and a little water until creamy.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    },
+    {
+      "text": "Dice the mango and sprinkle with pumpkin seeds.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    }
+  ]
+}

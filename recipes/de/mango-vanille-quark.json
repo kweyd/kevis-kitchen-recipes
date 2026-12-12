@@ -1,0 +1,96 @@
+{
+  "id": "mango-vanille-quark",
+  "version": 1,
+  "title": "Mango-Vanille-Quark",
+  "summary": "Proteinreicher Vanillequark mit Mango",
+  "emoji": "🥭",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 327,
+    "protein": 37,
+    "fat": 8,
+    "carbs": 28
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Mango",
+      "amount": 120,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Kürbiskerne",
+      "amount": 15,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Vanille",
+      "amount": 3,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Wasser",
+      "amount": 30,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark mit Vanille und etwas Wasser cremig rühren.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    },
+    {
+      "text": "Mango würfeln und mit Kürbiskernen darübergeben.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    }
+  ]
+}
