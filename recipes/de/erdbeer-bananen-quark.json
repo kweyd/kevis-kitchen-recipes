@@ -1,0 +1,100 @@
+{
+  "id": "erdbeer-bananen-quark",
+  "version": 1,
+  "title": "Erdbeer-Bananen-Quark",
+  "summary": "Proteinreiches Frühstück mit Erdbeer, Bananen und Mandelmus",
+  "emoji": "🍌",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 321,
+    "protein": 34,
+    "fat": 7,
+    "carbs": 33
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Banane",
+      "amount": 70,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Mandelmus",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "name": "Wasser",
+      "amount": 30,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark mit etwas Wasser glatt rühren.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Erdbeeren schneiden, Banane in Scheiben schneiden und mit Mandelmus auf dem Quark verteilen.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}

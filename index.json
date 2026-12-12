@@ -2,6 +2,15 @@
   "version": 2,
   "recipes": [
     {
+      "id": "apfel-zimt-overnight-oats",
+      "version": 1,
+      "image": "images/apfel-zimt-overnight-oats.jpg",
+      "languages": {
+        "de": "recipes/de/apfel-zimt-overnight-oats.json",
+        "en": "recipes/en/apfel-zimt-overnight-oats.json"
+      }
+    },
+    {
       "id": "beef-wellington",
       "version": 2,
       "image": "images/beef-wellington.jpg",
@@ -197,6 +206,15 @@
       "languages": {
         "de": "recipes/de/erbsenrisotto.json",
         "en": "recipes/en/erbsenrisotto.json"
+      }
+    },
+    {
+      "id": "erdbeer-bananen-quark",
+      "version": 1,
+      "image": "images/erdbeer-bananen-quark.jpg",
+      "languages": {
+        "de": "recipes/de/erdbeer-bananen-quark.json",
+        "en": "recipes/en/erdbeer-bananen-quark.json"
       }
     },
     {
@@ -407,12 +425,12 @@
       }
     },
     {
-      "id": "himbeer-kokos-skyr",
+      "id": "heidelbeer-skyr-bowl",
       "version": 1,
-      "image": "images/himbeer-kokos-skyr.jpg",
+      "image": "images/heidelbeer-skyr-bowl.jpg",
       "languages": {
-        "de": "recipes/de/himbeer-kokos-skyr.json",
-        "en": "recipes/en/himbeer-kokos-skyr.json"
+        "de": "recipes/de/heidelbeer-skyr-bowl.json",
+        "en": "recipes/en/heidelbeer-skyr-bowl.json"
       }
     },
     {
@@ -512,6 +530,15 @@
       "languages": {
         "de": "recipes/de/mandelbutter-zucchini-schiffchen.json",
         "en": "recipes/en/mandelbutter-zucchini-schiffchen.json"
+      }
+    },
+    {
+      "id": "mango-vanille-quark",
+      "version": 1,
+      "image": "images/mango-vanille-quark.jpg",
+      "languages": {
+        "de": "recipes/de/mango-vanille-quark.json",
+        "en": "recipes/en/mango-vanille-quark.json"
       }
     },
     {

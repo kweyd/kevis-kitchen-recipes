@@ -1,0 +1,110 @@
+{
+  "id": "apfel-zimt-overnight-oats",
+  "version": 1,
+  "title": "Apfel-Zimt-Overnight-Oats",
+  "summary": "Proteinreiche Overnight-Oats mit weihnachtlicher Note",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 354,
+    "protein": 35,
+    "fat": 6,
+    "carbs": 45
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Apfel",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 35,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Wasser",
+      "amount": 50,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Chiasamem",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Zimt",
+      "amount": 3,
+      "unit": "g",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Haferflocken, Chiasamen, Wasser und Skyr vermischen. Apfel würfeln und unterheben.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Über Nacht kaltstellen."
+    },
+    {
+      "text": "Mit Zimt bestreuen.",
+      "ingredients": [
+        {
+          "ingredient": 5
+        }
+      ]
+    }
+  ]
+}
