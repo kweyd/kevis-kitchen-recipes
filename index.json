@@ -407,6 +407,15 @@
       }
     },
     {
+      "id": "himbeer-kokos-skyr",
+      "version": 1,
+      "image": "images/himbeer-kokos-skyr.jpg",
+      "languages": {
+        "de": "recipes/de/himbeer-kokos-skyr.json",
+        "en": "recipes/en/himbeer-kokos-skyr.json"
+      }
+    },
+    {
       "id": "huhnersuppe",
       "version": 2,
       "image": "images/huhnersuppe.jpg",
