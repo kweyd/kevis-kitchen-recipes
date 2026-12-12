@@ -200,6 +200,15 @@
       }
     },
     {
+      "id": "erdbeer-bananen-quark",
+      "version": 1,
+      "image": "images/erdbeer-bananen-quark.jpg",
+      "languages": {
+        "de": "recipes/de/erdbeer-bananen-quark.json",
+        "en": "recipes/en/erdbeer-bananen-quark.json"
+      }
+    },
+    {
       "id": "erdnuss-chili-nudeln",
       "version": 2,
       "image": "images/erdnuss-chili-nudeln.jpg",
