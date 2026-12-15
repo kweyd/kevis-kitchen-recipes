@@ -1,0 +1,110 @@
+{
+  "id": "tiramisu-overnight-oats",
+  "version": 1,
+  "title": "Tiramisu overnight oats",
+  "summary": "Protein tiramisu",
+  "emoji": "🧁",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 346,
+    "protein": 32,
+    "fat": 11,
+    "carbs": 30
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 35,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "espresso",
+      "amount": 60,
+      "unit": "ml",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Cocoa for baking",
+      "amount": 10,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Almond paste",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Soak the oatmeal with espresso.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    },
+    {
+      "text": "Mix Skyr with oatmeal flakes and layer it on top.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Add almond butter, sprinkle with cocoa powder and refrigerate overnight.",
+      "ingredients": [
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
