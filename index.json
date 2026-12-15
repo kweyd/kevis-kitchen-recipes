@@ -3,7 +3,7 @@
   "recipes": [
     {
       "id": "apfel-zimt-overnight-oats",
-      "version": 1,
+      "version": 2,
       "image": "images/apfel-zimt-overnight-oats.jpg",
       "languages": {
         "de": "recipes/de/apfel-zimt-overnight-oats.json",
@@ -426,7 +426,7 @@
     },
     {
       "id": "heidelbeer-skyr-bowl",
-      "version": 1,
+      "version": 2,
       "image": "images/heidelbeer-skyr-bowl.jpg",
       "languages": {
         "de": "recipes/de/heidelbeer-skyr-bowl.json",
@@ -435,7 +435,7 @@
     },
     {
       "id": "himbeer-kokos-skyr",
-      "version": 1,
+      "version": 2,
       "image": "images/himbeer-kokos-skyr.jpg",
       "languages": {
         "de": "recipes/de/himbeer-kokos-skyr.json",
