@@ -561,7 +561,7 @@
     },
     {
       "id": "mini-quark-kasekuchen",
-      "version": 1,
+      "version": 2,
       "image": "images/mini-quark-kasekuchen.jpg",
       "languages": {
         "de": "recipes/de/mini-quark-kasekuchen.json",
