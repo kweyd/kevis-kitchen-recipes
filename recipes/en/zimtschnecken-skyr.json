@@ -1,0 +1,149 @@
+{
+  "id": "zimtschnecken-skyr",
+  "version": 1,
+  "title": "Cinnamon snail skyr",
+  "summary": "Protein-rich breakfast with a cinnamon note",
+  "emoji": "🍥",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 352,
+    "protein": 34,
+    "fat": 9,
+    "carbs": 36
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "apple",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 20,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "walnut",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts",
+        "histamine"
+      ]
+    },
+    {
+      "name": "cinnamon",
+      "amount": 3,
+      "unit": "g",
+      "category": "spices",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Vanilla",
+      "amount": 3,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "water",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "maple syrup",
+      "amount": 10,
+      "unit": "ml",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Cube the apples and sauté them in a pan for 3–4 minutes with a little water and cinnamon. Finely chop the walnuts and caramelize them in a pan with maple syrup.",
+      "timerMinutes": 4,
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 7
+        }
+      ]
+    },
+    {
+      "text": "Stir the Skyr with vanilla.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 5
+        }
+      ]
+    },
+    {
+      "text": "Top with apple, oatmeal and caramelized walnuts.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    }
+  ]
+}
