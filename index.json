@@ -821,6 +821,15 @@
       }
     },
     {
+      "id": "tiramisu-overnight-oats",
+      "version": 1,
+      "image": "images/tiramisu-overnight-oats.jpg",
+      "languages": {
+        "de": "recipes/de/tiramisu-overnight-oats.json",
+        "en": "recipes/en/tiramisu-overnight-oats.json"
+      }
+    },
+    {
       "id": "tofu-schnitzel-bowl",
       "version": 2,
       "image": "images/tofu-schnitzel-bowl.jpg",
