@@ -1,0 +1,149 @@
+{
+  "id": "zimtschnecken-skyr",
+  "version": 1,
+  "title": "Zimtschnecken-Skyr",
+  "summary": "Proteinreiches Frühstück mit einer Zimtnote",
+  "emoji": "🍥",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 352,
+    "protein": 34,
+    "fat": 9,
+    "carbs": 36
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Apfel",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 20,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Walnuss",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts",
+        "histamine"
+      ]
+    },
+    {
+      "name": "Zimt",
+      "amount": 3,
+      "unit": "g",
+      "category": "spices",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Vanille",
+      "amount": 3,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Wasser",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 10,
+      "unit": "ml",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Apfel würfeln und mit etwas Wasser und Zimt 3–4 Minuten in der Pfanne dünsten. Walnüsse hacken und mit Ahornsirup in einer Pfanne karamellisieren.",
+      "timerMinutes": 4,
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 7
+        }
+      ]
+    },
+    {
+      "text": "Skyr mit Vanille verrühren.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 5
+        }
+      ]
+    },
+    {
+      "text": "Apfel, Haferflocken und karamellisierte Walnüsse darübergeben.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    }
+  ]
+}
