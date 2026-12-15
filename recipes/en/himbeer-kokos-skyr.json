@@ -1,6 +1,6 @@
 {
   "id": "himbeer-kokos-skyr",
-  "version": 1,
+  "version": 2,
   "title": "Raspberry coconut Skyr",
   "summary": "Protein-rich breakfast with coconut and strawberries",
   "emoji": "🥥",
@@ -23,8 +23,11 @@
       "unit": "g",
       "category": "dairy",
       "pantry": false,
-      "diet": "plant",
-      "allergens": []
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
     },
     {
       "name": "Raspberries",
