@@ -866,6 +866,15 @@
       }
     },
     {
+      "id": "zimtschnecken-skyr",
+      "version": 1,
+      "image": "images/zimtschnecken-skyr.jpg",
+      "languages": {
+        "de": "recipes/de/zimtschnecken-skyr.json",
+        "en": "recipes/en/zimtschnecken-skyr.json"
+      }
+    },
+    {
       "id": "zitronen-feta-pasta-mit-erbsen",
       "version": 2,
       "image": "images/zitronen-feta-pasta-mit-erbsen.jpg",
