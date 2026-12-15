@@ -1,6 +1,6 @@
 {
   "id": "mini-quark-kasekuchen",
-  "version": 1,
+  "version": 2,
   "title": "Mini-Quark-Käsekuchen",
   "summary": "Frühstücks Käsekuchen mit viel Protein",
   "emoji": "🍰",
@@ -72,13 +72,22 @@
   ],
   "steps": [
     {
-      "text": "Quark, Ei, Puddingpulver und Honig verrühren."
+      "text": "Quark, Ei, Puddingpulver und Honig verrühren.",
+      "ingredients": [
+        { "ingredient": 0 },
+        { "ingredient": 1 },
+        { "ingredient": 2 },
+        { "ingredient": 4 }
+      ]
     },
     {
       "text": "In eine kleine ofenfeste Form geben und bei 175 °C Ober-/Unterhitze etwa 25–30 Minuten backen."
     },
     {
-      "text": "Mit Erdbeeren servieren."
+      "text": "Mit Erdbeeren servieren.",
+      "ingredients": [
+        { "ingredient": 3 }
+      ]
     }
   ]
 }

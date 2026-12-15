@@ -1,6 +1,6 @@
 {
   "id": "mini-quark-kasekuchen",
-  "version": 1,
+  "version": 2,
   "title": "Mini quark cheesecake",
   "summary": "Breakfast cheesecake with lots of protein",
   "emoji": "🍰",
@@ -72,13 +72,22 @@
   ],
   "steps": [
     {
-      "text": "Mix quark, egg, pudding powder and honey."
+      "text": "Mix quark, egg, pudding powder and honey.",
+      "ingredients": [
+        { "ingredient": 0 },
+        { "ingredient": 1 },
+        { "ingredient": 2 },
+        { "ingredient": 4 }
+      ]
     },
     {
       "text": "Put into a small oven-proof mold and bake at 175 °C top/bottom heat for about 25-30 minutes."
     },
     {
-      "text": "Serve with strawberries."
+      "text": "Serve with strawberries.",
+      "ingredients": [
+        { "ingredient": 3 }
+      ]
     }
   ]
 }
