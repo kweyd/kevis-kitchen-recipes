@@ -1,0 +1,105 @@
+{
+  "id": "schoko-bananen-proteincreme",
+  "version": 1,
+  "title": "Schoko-Bananen-Proteincreme",
+  "summary": "ScHOckOLaDE",
+  "emoji": "🍌",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 325,
+    "protein": 36,
+    "fat": 8,
+    "carbs": 31
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Banane",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Backkakao",
+      "amount": 10,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 10,
+      "unit": "g",
+      "category": "snacks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Wasser",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark mit Kakao und etwas Wasser cremig rühren.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Banane zerdrücken und unterheben.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Schokolade fein hacken und darüberstreuen.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
