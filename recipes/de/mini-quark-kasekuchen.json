@@ -1,0 +1,84 @@
+{
+  "id": "mini-quark-kasekuchen",
+  "version": 1,
+  "title": "Mini-Quark-Käsekuchen",
+  "summary": "Frühstücks Käsekuchen mit viel Protein",
+  "emoji": "🍰",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 290,
+    "protein": 34,
+    "fat": 6,
+    "carbs": 26
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "piece",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "name": "Vanillepuddingpulver",
+      "amount": 15,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Honig",
+      "amount": 5,
+      "unit": "g",
+      "category": "breakfast",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark, Ei, Puddingpulver und Honig verrühren."
+    },
+    {
+      "text": "In eine kleine ofenfeste Form geben und bei 175 °C Ober-/Unterhitze etwa 25–30 Minuten backen."
+    },
+    {
+      "text": "Mit Erdbeeren servieren."
+    }
+  ]
+}
