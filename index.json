@@ -560,6 +560,15 @@
       }
     },
     {
+      "id": "mini-quark-kasekuchen",
+      "version": 1,
+      "image": "images/mini-quark-kasekuchen.jpg",
+      "languages": {
+        "de": "recipes/de/mini-quark-kasekuchen.json",
+        "en": "recipes/en/mini-quark-kasekuchen.json"
+      }
+    },
+    {
       "id": "nudeln-mit-hahnchenbrustfilet-und-parmesan",
       "version": 2,
       "image": "images/nudeln-mit-hahnchenbrustfilet-und-parmesan.jpg",
