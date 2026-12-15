@@ -740,6 +740,15 @@
       }
     },
     {
+      "id": "schoko-bananen-proteincreme",
+      "version": 1,
+      "image": "images/schoko-bananen-proteincreme.jpg",
+      "languages": {
+        "de": "recipes/de/schoko-bananen-proteincreme.json",
+        "en": "recipes/en/schoko-bananen-proteincreme.json"
+      }
+    },
+    {
       "id": "schupfnudeln-mit-mohn-vanille-sosse",
       "version": 2,
       "image": "images/schupfnudeln-mit-mohn-vanille-sosse.jpg",
