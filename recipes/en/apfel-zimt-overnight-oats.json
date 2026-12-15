@@ -1,6 +1,6 @@
 {
   "id": "apfel-zimt-overnight-oats",
-  "version": 1,
+  "version": 2,
   "title": "Apple-cinnamon overnight oats",
   "summary": "Protein-rich overnight oats with a Christmas touch",
   "emoji": "🍲",
@@ -23,8 +23,11 @@
       "unit": "g",
       "category": "dairy",
       "pantry": false,
-      "diet": "plant",
-      "allergens": []
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
     },
     {
       "name": "apple",

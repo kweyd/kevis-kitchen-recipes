@@ -1,6 +1,6 @@
 {
   "id": "heidelbeer-skyr-bowl",
-  "version": 1,
+  "version": 2,
   "title": "Heidelbeer-Skyr-Bowl",
   "summary": "Proteinreiches Frühstück mit Zimtnote und Heidelbeeren",
   "emoji": "🫐",
@@ -23,8 +23,11 @@
       "unit": "g",
       "category": "dairy",
       "pantry": false,
-      "diet": "plant",
-      "allergens": []
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
     },
     {
       "name": "Heidelbeeren",
