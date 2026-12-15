@@ -1,0 +1,99 @@
+{
+  "id": "peanut-butter-jelly-skyr",
+  "version": 1,
+  "title": "Peanut butter jelly skyr",
+  "summary": "Peanut Butter Jelly Time",
+  "emoji": "🥜",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 366,
+    "protein": 36,
+    "fat": 13,
+    "carbs": 27
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Raspberries",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Peanut butter",
+      "amount": 20,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "peanuts",
+        "histamine"
+      ]
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 10,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Press the raspberries.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Put Skyr in a bowl, spread raspberry jam and peanut butter on top.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    },
+    {
+      "text": "Sprinkle with oatmeal flakes.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}

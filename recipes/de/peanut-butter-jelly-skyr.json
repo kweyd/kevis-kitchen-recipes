@@ -1,0 +1,99 @@
+{
+  "id": "peanut-butter-jelly-skyr",
+  "version": 1,
+  "title": "Peanut-Butter-Jelly-Skyr",
+  "summary": "Peanut Butter Jelly Time",
+  "emoji": "🥜",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 366,
+    "protein": 36,
+    "fat": 13,
+    "carbs": 27
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Himbeeren",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Erdnussbutter",
+      "amount": 20,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "peanuts",
+        "histamine"
+      ]
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 10,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Himbeeren zerdrücken.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Skyr in eine Schüssel geben, Himbeermus und Erdnussmus darauf verteilen.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    },
+    {
+      "text": "Mit Haferflocken bestreuen.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}

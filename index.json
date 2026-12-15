@@ -659,6 +659,15 @@
       }
     },
     {
+      "id": "peanut-butter-jelly-skyr",
+      "version": 1,
+      "image": "images/peanut-butter-jelly-skyr.jpg",
+      "languages": {
+        "de": "recipes/de/peanut-butter-jelly-skyr.json",
+        "en": "recipes/en/peanut-butter-jelly-skyr.json"
+      }
+    },
+    {
       "id": "pfannengnocchi-mit-spinat",
       "version": 2,
       "image": "images/pfannengnocchi-mit-spinat.jpg",
