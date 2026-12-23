@@ -11,6 +11,15 @@
       }
     },
     {
+      "id": "avocado-ei-skyr-bowl",
+      "version": 1,
+      "image": "images/avocado-ei-skyr-bowl.jpg",
+      "languages": {
+        "de": "recipes/de/avocado-ei-skyr-bowl.json",
+        "en": "recipes/en/avocado-ei-skyr-bowl.json"
+      }
+    },
+    {
       "id": "beef-wellington",
       "version": 2,
       "image": "images/beef-wellington.jpg",
