@@ -443,6 +443,15 @@
       }
     },
     {
+      "id": "himbeer-chia-protein-pudding",
+      "version": 1,
+      "image": "images/himbeer-chia-protein-pudding.jpg",
+      "languages": {
+        "de": "recipes/de/himbeer-chia-protein-pudding.json",
+        "en": "recipes/en/himbeer-chia-protein-pudding.json"
+      }
+    },
+    {
       "id": "himbeer-kokos-skyr",
       "version": 2,
       "image": "images/himbeer-kokos-skyr.jpg",
