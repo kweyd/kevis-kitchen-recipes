@@ -1,0 +1,105 @@
+{
+  "id": "erdbeer-bananen-protein-smoothie",
+  "version": 1,
+  "title": "Strawberry banana protein smoothie",
+  "summary": "In the morning, put the banana in the juice",
+  "emoji": "🍓",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 334,
+    "protein": 33,
+    "fat": 2,
+    "carbs": 45
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegan Skyr",
+          "amount": 250,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Strawberries",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Bananas",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 20,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "water",
+      "amount": 100,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Put all the ingredients in a blender and puree finely. Use cold water additionally for a thinner consistency.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    }
+  ]
+}
