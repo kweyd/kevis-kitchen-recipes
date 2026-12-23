@@ -1,0 +1,109 @@
+{
+  "id": "krauterquark-mit-vollkornbrot",
+  "version": 1,
+  "title": "Herbal quark with whole grain bread",
+  "summary": "Gluten morning",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 341,
+    "protein": 32,
+    "fat": 3,
+    "carbs": 43
+  },
+  "ingredients": [
+    {
+      "name": "Low-fat cottage cheese",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Whole wheat bread",
+      "amount": 70,
+      "unit": "g",
+      "category": "bakery",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "cucumber",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Radishes",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Chives",
+      "amount": 5,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "pepper",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "water",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Stir the quark with a little water, chives, salt and pepper."
+    },
+    {
+      "text": "Cut cucumber and radishes."
+    },
+    {
+      "text": "Spread bread with herb quark and serve with vegetables."
+    }
+  ]
+}
