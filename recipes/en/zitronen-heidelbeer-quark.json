@@ -1,0 +1,128 @@
+{
+  "id": "zitronen-heidelbeer-quark",
+  "version": 1,
+  "title": "Lemon-blueberry quark",
+  "summary": "Bears from Heidelberg",
+  "emoji": "🍋",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 350,
+    "protein": 36,
+    "fat": 10,
+    "carbs": 30
+  },
+  "ingredients": [
+    {
+      "name": "Low-fat cottage cheese",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Bilberries",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Almonds",
+      "amount": 15,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 10,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Lemon zest",
+      "amount": 1,
+      "unit": "piece",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "honey",
+      "amount": 3,
+      "unit": "g",
+      "category": "breakfast",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": []
+    },
+    {
+      "name": "water",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Creamy mix quark with lemon zest, honey and a little water.",
+      "ingredients": [
+        {
+          "ingredient": 6
+        },
+        {
+          "ingredient": 5
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Top with blueberries, chopped almonds and oat flakes.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}

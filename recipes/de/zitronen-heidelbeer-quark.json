@@ -1,0 +1,128 @@
+{
+  "id": "zitronen-heidelbeer-quark",
+  "version": 1,
+  "title": "Zitronen-Heidelbeer-Quark",
+  "summary": "Bären aus Heidelberg",
+  "emoji": "🍋",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 350,
+    "protein": 36,
+    "fat": 10,
+    "carbs": 30
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Heidelbeeren",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Mandeln",
+      "amount": 15,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "nuts"
+      ]
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 10,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Zitronenabrieb",
+      "amount": 1,
+      "unit": "piece",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Honig",
+      "amount": 3,
+      "unit": "g",
+      "category": "breakfast",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": []
+    },
+    {
+      "name": "Wasser",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark mit Zitronenabrieb, Honig und etwas Wasser cremig rühren.",
+      "ingredients": [
+        {
+          "ingredient": 6
+        },
+        {
+          "ingredient": 5
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Heidelbeeren, gehackte Mandeln und Haferflocken darübergeben.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
