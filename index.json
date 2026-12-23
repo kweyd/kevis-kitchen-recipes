@@ -803,6 +803,15 @@
       }
     },
     {
+      "id": "schwarzwalder-kirsch-overnight-oats",
+      "version": 1,
+      "image": "images/schwarzwalder-kirsch-overnight-oats.jpg",
+      "languages": {
+        "de": "recipes/de/schwarzwalder-kirsch-overnight-oats.json",
+        "en": "recipes/en/schwarzwalder-kirsch-overnight-oats.json"
+      }
+    },
+    {
       "id": "shiitake-schoko-risotto",
       "version": 2,
       "image": "images/shiitake-schoko-risotto.jpg",

@@ -1,0 +1,102 @@
+{
+  "id": "schwarzwalder-kirsch-overnight-oats",
+  "version": 1,
+  "title": "Schwarzwälder-Kirsch-Overnight-Oats",
+  "summary": "Auch mal die Kirsche im Schwarzwald lassen",
+  "emoji": "🍰",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 376,
+    "protein": 30,
+    "fat": 8,
+    "carbs": 43
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Veganer Skyr",
+          "amount": 200,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 30,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Kirschen",
+      "amount": 100,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Backkakao",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Zartbitterschokolade",
+      "amount": 10,
+      "unit": "g",
+      "category": "snacks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Wasser",
+      "amount": 50,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Haferflocken, Skyr, Wasser und Kakao verrühren."
+    },
+    {
+      "text": "Kirschen unterheben und über Nacht kalt stellen. Morgens mit gehackter Schokolade garnieren."
+    }
+  ]
+}
