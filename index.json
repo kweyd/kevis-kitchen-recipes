@@ -506,6 +506,15 @@
       }
     },
     {
+      "id": "krauterquark-mit-vollkornbrot",
+      "version": 1,
+      "image": "images/krauterquark-mit-vollkornbrot.jpg",
+      "languages": {
+        "de": "recipes/de/krauterquark-mit-vollkornbrot.json",
+        "en": "recipes/en/krauterquark-mit-vollkornbrot.json"
+      }
+    },
+    {
       "id": "lachs-bowl",
       "version": 2,
       "image": "images/lachs-bowl.jpg",
