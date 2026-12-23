@@ -218,6 +218,15 @@
       }
     },
     {
+      "id": "erdbeer-bananen-protein-smoothie",
+      "version": 1,
+      "image": "images/erdbeer-bananen-protein-smoothie.jpg",
+      "languages": {
+        "de": "recipes/de/erdbeer-bananen-protein-smoothie.json",
+        "en": "recipes/en/erdbeer-bananen-protein-smoothie.json"
+      }
+    },
+    {
       "id": "erdbeer-bananen-quark",
       "version": 1,
       "image": "images/erdbeer-bananen-quark.jpg",
