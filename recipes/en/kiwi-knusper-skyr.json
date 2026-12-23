@@ -1,0 +1,104 @@
+{
+  "id": "kiwi-knusper-skyr",
+  "version": 1,
+  "title": "Kiwi crunch skyr",
+  "summary": "Get proteins and vitamins into you",
+  "emoji": "🥝",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 371,
+    "protein": 35,
+    "fat": 8,
+    "carbs": 40
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegan Skyr",
+          "amount": 250,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "kiwi",
+      "amount": 100,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 25,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Pumpkin seeds",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Peel and dice kiwi.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Put Skyr in a glass and layer with kiwi and oatmeal flakes.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    },
+    {
+      "text": "Sprinkle pumpkin seeds on top.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}

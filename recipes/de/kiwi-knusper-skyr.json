@@ -1,0 +1,104 @@
+{
+  "id": "kiwi-knusper-skyr",
+  "version": 1,
+  "title": "Kiwi-Knusper-Skyr",
+  "summary": "Proteine und Vitamine in dich rein",
+  "emoji": "🥝",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 371,
+    "protein": 35,
+    "fat": 8,
+    "carbs": 40
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Veganer Skyr",
+          "amount": 250,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Kiwi",
+      "amount": 100,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 25,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Kürbiskerne",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Kiwi schälen und würfeln.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Skyr in ein Glas geben und mit Kiwi und Haferflocken schichten.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        }
+      ]
+    },
+    {
+      "text": "Kürbiskerne darüberstreuen.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
