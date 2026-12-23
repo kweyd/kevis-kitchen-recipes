@@ -533,6 +533,15 @@
       }
     },
     {
+      "id": "lachs-skyr-vollkornbrot",
+      "version": 1,
+      "image": "images/lachs-skyr-vollkornbrot.jpg",
+      "languages": {
+        "de": "recipes/de/lachs-skyr-vollkornbrot.json",
+        "en": "recipes/en/lachs-skyr-vollkornbrot.json"
+      }
+    },
+    {
       "id": "mais-lauch-risotto-mit-speck",
       "version": 2,
       "image": "images/mais-lauch-risotto-mit-speck.jpg",
