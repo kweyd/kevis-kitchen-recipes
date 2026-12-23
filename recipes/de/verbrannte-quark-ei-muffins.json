@@ -1,0 +1,123 @@
+{
+  "id": "verbrannte-quark-ei-muffins",
+  "version": 1,
+  "title": "Verbrannte Quark-Ei-Muffins",
+  "summary": "Krustig",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 30,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 337,
+    "protein": 37,
+    "fat": 12,
+    "carbs": 15
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "piece",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "name": "Paprika",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Blattspinat",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Parmensan",
+      "amount": 10,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Eier mit Quark verrühren.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Paprika würfeln, Spinat klein schneiden und mit Parmesan unterheben.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "In Silikon-Muffinförmchen geben und bei 180 °C etwa 20–25 Minuten backen. Achtung, im Airfryer 160 °C sonst verbrennt es wie auf dem Bild",
+      "timerMinutes": 20,
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    }
+  ]
+}
