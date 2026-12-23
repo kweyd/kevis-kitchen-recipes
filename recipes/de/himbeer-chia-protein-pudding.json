@@ -1,0 +1,122 @@
+{
+  "id": "himbeer-chia-protein-pudding",
+  "version": 1,
+  "title": "Himbeer-Chia-Protein-Pudding",
+  "summary": "Süßes Protein in den Rachen rein",
+  "emoji": "🍮",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 331,
+    "protein": 34,
+    "fat": 8,
+    "carbs": 28
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Veganer Skyr",
+          "amount": 250,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Chiasamen",
+      "amount": 20,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Himbeeren",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Honig",
+      "amount": 5,
+      "unit": "g",
+      "category": "breakfast",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [],
+      "alternatives": [
+        {
+          "name": "Ahornsirup",
+          "amount": 5,
+          "unit": "g",
+          "category": "breakfast",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Wasser",
+      "amount": 50,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Skyr mit Chiasamen und Wasser vermengen.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Mindestens 2 Stunden, idealerweise über Nacht, kalt stellen.",
+      "timerMinutes": 120
+    },
+    {
+      "text": "Himbeeren zerdrücken und mit Honig darübergeben.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    }
+  ]
+}

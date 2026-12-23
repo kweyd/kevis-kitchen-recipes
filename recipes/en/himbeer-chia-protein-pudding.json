@@ -1,0 +1,122 @@
+{
+  "id": "himbeer-chia-protein-pudding",
+  "version": 1,
+  "title": "Raspberry chia protein pudding",
+  "summary": "Put sweet protein in the throat",
+  "emoji": "🍮",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 331,
+    "protein": 34,
+    "fat": 8,
+    "carbs": 28
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 250,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegan Skyr",
+          "amount": 250,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Chia seeds",
+      "amount": 20,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Raspberries",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "honey",
+      "amount": 5,
+      "unit": "g",
+      "category": "breakfast",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [],
+      "alternatives": [
+        {
+          "name": "Maple syrup",
+          "amount": 5,
+          "unit": "g",
+          "category": "breakfast",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "water",
+      "amount": 50,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix Skyr with chia seeds and water.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Store in a cool place for at least 2 hours, ideally overnight.",
+      "timerMinutes": 120
+    },
+    {
+      "text": "Press down the raspberries and pour honey over them.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    }
+  ]
+}
