@@ -497,6 +497,15 @@
       }
     },
     {
+      "id": "kiwi-knusper-skyr",
+      "version": 1,
+      "image": "images/kiwi-knusper-skyr.jpg",
+      "languages": {
+        "de": "recipes/de/kiwi-knusper-skyr.json",
+        "en": "recipes/en/kiwi-knusper-skyr.json"
+      }
+    },
+    {
       "id": "krauter-fleischballchen-mit-feta-creme",
       "version": 2,
       "image": "images/krauter-fleischballchen-mit-feta-creme.jpg",
