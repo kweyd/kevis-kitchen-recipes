@@ -1,0 +1,123 @@
+{
+  "id": "verbrannte-quark-ei-muffins",
+  "version": 1,
+  "title": "Burnt quark egg muffins",
+  "summary": "Crusty",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 30,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 337,
+    "protein": 37,
+    "fat": 12,
+    "carbs": 15
+  },
+  "ingredients": [
+    {
+      "name": "Low-fat cottage cheese",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Eggs",
+      "amount": 2,
+      "unit": "piece",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "name": "paprika",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "leaf spinach",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Parmesan cheese",
+      "amount": 10,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix eggs with quark.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Dice the bell pepper, chop the spinach finely and stir in the Parmesan.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Place in silicone muffin tins and bake at 180 °C for about 20–25 minutes. Caution: in the air fryer at 160 °C it will otherwise burn like in the picture.",
+      "timerMinutes": 20,
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 4
+        }
+      ]
+    }
+  ]
+}
