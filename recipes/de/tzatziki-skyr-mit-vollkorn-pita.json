@@ -1,0 +1,125 @@
+{
+  "id": "tzatziki-skyr-mit-vollkorn-pita",
+  "version": 1,
+  "title": "Tzatziki-Skyr mit Vollkorn-Pita",
+  "summary": "Mundgeruch am Morgen",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 369,
+    "protein": 30,
+    "fat": 8,
+    "carbs": 43
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Veganer Skyr",
+          "amount": 200,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Pita",
+      "amount": 60,
+      "unit": "g",
+      "category": "bakery",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Gurke",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Tomate",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Knoblauch",
+      "amount": 2,
+      "unit": "clove",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 5,
+      "unit": "g",
+      "category": "spices",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Gurke schälen und raspeln, ausdrücken und mit Skyr, Knoblauch und vermischen.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Mit Olivenöl beträufeln.",
+      "ingredients": [
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Tomaten schneiden und mit leicht erwärmter Pita servieren.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 1
+        }
+      ]
+    }
+  ]
+}
