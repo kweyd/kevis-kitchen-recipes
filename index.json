@@ -920,6 +920,15 @@
       }
     },
     {
+      "id": "verbrannte-quark-ei-muffins",
+      "version": 1,
+      "image": "images/verbrannte-quark-ei-muffins.jpg",
+      "languages": {
+        "de": "recipes/de/verbrannte-quark-ei-muffins.json",
+        "en": "recipes/en/verbrannte-quark-ei-muffins.json"
+      }
+    },
+    {
       "id": "vereinfachtes-bulgoki",
       "version": 2,
       "image": "images/vereinfachtes-bulgoki.jpg",
