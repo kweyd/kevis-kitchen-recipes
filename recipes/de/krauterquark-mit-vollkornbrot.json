@@ -1,0 +1,109 @@
+{
+  "id": "krauterquark-mit-vollkornbrot",
+  "version": 1,
+  "title": "Kräuterquark mit Vollkornbrot",
+  "summary": "Gluten Morgen",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 341,
+    "protein": 32,
+    "fat": 3,
+    "carbs": 43
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Vollkornbrot",
+      "amount": 70,
+      "unit": "g",
+      "category": "bakery",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Gurke",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Radieschen",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Schnittlauch",
+      "amount": 5,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Wasser",
+      "amount": 20,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark mit etwas Wasser, Schnittlauch, Salz und Pfeffer verrühren."
+    },
+    {
+      "text": "Gurke und Radieschen schneiden."
+    },
+    {
+      "text": "Brot mit Kräuterquark bestreichen und Gemüse dazu servieren."
+    }
+  ]
+}
