@@ -965,6 +965,15 @@
       }
     },
     {
+      "id": "zitronen-heidelbeer-quark",
+      "version": 1,
+      "image": "images/zitronen-heidelbeer-quark.jpg",
+      "languages": {
+        "de": "recipes/de/zitronen-heidelbeer-quark.json",
+        "en": "recipes/en/zitronen-heidelbeer-quark.json"
+      }
+    },
+    {
       "id": "zitronen-petersilienrisotto",
       "version": 2,
       "image": "images/zitronen-petersilienrisotto.jpg",
