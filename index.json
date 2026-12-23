@@ -884,6 +884,15 @@
       }
     },
     {
+      "id": "tzatziki-skyr-mit-vollkorn-pita",
+      "version": 1,
+      "image": "images/tzatziki-skyr-mit-vollkorn-pita.jpg",
+      "languages": {
+        "de": "recipes/de/tzatziki-skyr-mit-vollkorn-pita.json",
+        "en": "recipes/en/tzatziki-skyr-mit-vollkorn-pita.json"
+      }
+    },
+    {
       "id": "vereinfachtes-bulgoki",
       "version": 2,
       "image": "images/vereinfachtes-bulgoki.jpg",
