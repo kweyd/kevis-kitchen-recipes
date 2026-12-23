@@ -1,0 +1,122 @@
+{
+  "id": "lachs-skyr-vollkornbrot",
+  "version": 1,
+  "title": "Salmon-skyr whole grain bread",
+  "summary": "Salmon on the table",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 334,
+    "protein": 34,
+    "fat": 8,
+    "carbs": 31
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegan Skyr",
+          "amount": 150,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Smoked salmon",
+      "amount": 60,
+      "unit": "g",
+      "category": "meatFish",
+      "pantry": false,
+      "diet": "fish",
+      "allergens": [
+        "fish",
+        "histamine"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegetarian salmon",
+          "amount": 60,
+          "unit": "g",
+          "category": "meatFish",
+          "diet": "fish",
+          "allergens": [
+            "fish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Whole wheat bread",
+      "amount": 70,
+      "unit": "g",
+      "category": "bakery",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "cucumber",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "lemon",
+      "amount": 0.5,
+      "unit": "piece",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "pepper",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Stir in Skyr with salt, pepper and lemon juice."
+    },
+    {
+      "text": "Spread bread with it, place smoked salmon on top and serve with cucumber slices."
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "lachs-skyr-vollkornbrot",
+  "version": 1,
+  "title": "Lachs-Skyr-Vollkornbrot",
+  "summary": "Lachs aufn Tisch",
+  "emoji": "🍲",
+  "servings": 1,
+  "prepMinutes": 10,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 334,
+    "protein": 34,
+    "fat": 8,
+    "carbs": 31
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Veganer Skyr",
+          "amount": 150,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Räucherlachs",
+      "amount": 60,
+      "unit": "g",
+      "category": "meatFish",
+      "pantry": false,
+      "diet": "fish",
+      "allergens": [
+        "fish",
+        "histamine"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegetarischer Lachs",
+          "amount": 60,
+          "unit": "g",
+          "category": "meatFish",
+          "diet": "fish",
+          "allergens": [
+            "fish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vollkornbrot",
+      "amount": 70,
+      "unit": "g",
+      "category": "bakery",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Gurke",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "piece",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Salz",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Pfeffer",
+      "amount": 1,
+      "unit": "pinch",
+      "category": "spices",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Skyr mit Salz, Pfeffer und Zitronensaft verrühren."
+    },
+    {
+      "text": "Brot damit bestreichen, Räucherlachs darauflegen und mit Gurkenscheiben servieren."
+    }
+  ]
+}
