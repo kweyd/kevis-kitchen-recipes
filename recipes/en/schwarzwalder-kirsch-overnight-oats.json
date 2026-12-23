@@ -1,0 +1,102 @@
+{
+  "id": "schwarzwalder-kirsch-overnight-oats",
+  "version": 1,
+  "title": "Black Forest cherry overnight oats",
+  "summary": "Also let the cherry in the Black Forest",
+  "emoji": "🍰",
+  "servings": 1,
+  "prepMinutes": 15,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 376,
+    "protein": 30,
+    "fat": 8,
+    "carbs": 43
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 200,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegan Skyr",
+          "amount": 200,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 30,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    {
+      "name": "Cherries",
+      "amount": 100,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Cocoa for baking",
+      "amount": 10,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Mildly dark chocolate",
+      "amount": 10,
+      "unit": "g",
+      "category": "snacks",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "water",
+      "amount": 50,
+      "unit": "ml",
+      "category": "drinks",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Stir together oatmeal, Skyr, water and cocoa."
+    },
+    {
+      "text": "Pick the cherries and refrigerate overnight. Garnish in the morning with chopped chocolate."
+    }
+  ]
+}
