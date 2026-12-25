@@ -1,6 +1,6 @@
 {
   "id": "kiwi-knusper-skyr",
-  "version": 1,
+  "version": 2,
   "title": "Kiwi-Knusper-Skyr",
   "summary": "Proteine und Vitamine in dich rein",
   "emoji": "🥝",
@@ -83,9 +83,6 @@
       "ingredients": [
         {
           "ingredient": 0
-        },
-        {
-          "ingredient": 1
         },
         {
           "ingredient": 2

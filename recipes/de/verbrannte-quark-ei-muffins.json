@@ -1,6 +1,6 @@
 {
   "id": "verbrannte-quark-ei-muffins",
-  "version": 1,
+  "version": 2,
   "title": "Verbrannte Quark-Ei-Muffins",
   "summary": "Krustig",
   "emoji": "🍲",
@@ -100,24 +100,7 @@
     },
     {
       "text": "In Silikon-Muffinförmchen geben und bei 180 °C etwa 20–25 Minuten backen. Achtung, im Airfryer 160 °C sonst verbrennt es wie auf dem Bild",
-      "timerMinutes": 20,
-      "ingredients": [
-        {
-          "ingredient": 0
-        },
-        {
-          "ingredient": 1
-        },
-        {
-          "ingredient": 2
-        },
-        {
-          "ingredient": 3
-        },
-        {
-          "ingredient": 4
-        }
-      ]
+      "timerMinutes": 20
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "tzatziki-skyr-mit-vollkorn-pita",
-  "version": 1,
+  "version": 2,
   "title": "Tzatziki-Skyr with whole grain pita",
   "summary": "Bad breath in the morning",
   "emoji": "🍲",
@@ -106,7 +106,7 @@
       "text": "Drizzle with olive oil.",
       "ingredients": [
         {
-          "ingredient": 4
+          "ingredient": 5
         }
       ]
     },

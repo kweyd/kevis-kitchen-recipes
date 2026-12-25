@@ -1,6 +1,6 @@
 {
   "id": "verbrannte-quark-ei-muffins",
-  "version": 1,
+  "version": 2,
   "title": "Burnt quark egg muffins",
   "summary": "Crusty",
   "emoji": "🍲",
@@ -100,24 +100,7 @@
     },
     {
       "text": "Place in silicone muffin tins and bake at 180 °C for about 20–25 minutes. Caution: in the air fryer at 160 °C it will otherwise burn like in the picture.",
-      "timerMinutes": 20,
-      "ingredients": [
-        {
-          "ingredient": 0
-        },
-        {
-          "ingredient": 1
-        },
-        {
-          "ingredient": 2
-        },
-        {
-          "ingredient": 3
-        },
-        {
-          "ingredient": 4
-        }
-      ]
+      "timerMinutes": 20
     }
   ]
 }

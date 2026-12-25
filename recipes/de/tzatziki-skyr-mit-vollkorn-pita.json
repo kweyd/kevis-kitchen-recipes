@@ -1,6 +1,6 @@
 {
   "id": "tzatziki-skyr-mit-vollkorn-pita",
-  "version": 1,
+  "version": 2,
   "title": "Tzatziki-Skyr mit Vollkorn-Pita",
   "summary": "Mundgeruch am Morgen",
   "emoji": "🍲",
@@ -106,7 +106,7 @@
       "text": "Mit Olivenöl beträufeln.",
       "ingredients": [
         {
-          "ingredient": 4
+          "ingredient": 5
         }
       ]
     },
