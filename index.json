@@ -453,7 +453,7 @@
     },
     {
       "id": "himbeer-chia-protein-pudding",
-      "version": 1,
+      "version": 2,
       "image": "images/himbeer-chia-protein-pudding.jpg",
       "languages": {
         "de": "recipes/de/himbeer-chia-protein-pudding.json",
@@ -516,7 +516,7 @@
     },
     {
       "id": "kiwi-knusper-skyr",
-      "version": 1,
+      "version": 2,
       "image": "images/kiwi-knusper-skyr.jpg",
       "languages": {
         "de": "recipes/de/kiwi-knusper-skyr.json",
@@ -723,7 +723,7 @@
     },
     {
       "id": "peanut-butter-jelly-skyr",
-      "version": 1,
+      "version": 2,
       "image": "images/peanut-butter-jelly-skyr.jpg",
       "languages": {
         "de": "recipes/de/peanut-butter-jelly-skyr.json",
@@ -839,6 +839,14 @@
       }
     },
     {
+      "id": "selleriesalat",
+      "version": 1,
+      "image": "images/selleriesalat.jpg",
+      "languages": {
+        "de": "recipes/de/selleriesalat.json"
+      }
+    },
+    {
       "id": "shiitake-schoko-risotto",
       "version": 2,
       "image": "images/shiitake-schoko-risotto.jpg",
@@ -912,7 +920,7 @@
     },
     {
       "id": "tiramisu-overnight-oats",
-      "version": 1,
+      "version": 2,
       "image": "images/tiramisu-overnight-oats.jpg",
       "languages": {
         "de": "recipes/de/tiramisu-overnight-oats.json",
@@ -948,7 +956,7 @@
     },
     {
       "id": "tzatziki-skyr-mit-vollkorn-pita",
-      "version": 1,
+      "version": 2,
       "image": "images/tzatziki-skyr-mit-vollkorn-pita.jpg",
       "languages": {
         "de": "recipes/de/tzatziki-skyr-mit-vollkorn-pita.json",
@@ -957,7 +965,7 @@
     },
     {
       "id": "verbrannte-quark-ei-muffins",
-      "version": 1,
+      "version": 2,
       "image": "images/verbrannte-quark-ei-muffins.jpg",
       "languages": {
         "de": "recipes/de/verbrannte-quark-ei-muffins.json",
@@ -984,7 +992,7 @@
     },
     {
       "id": "zimtschnecken-skyr",
-      "version": 1,
+      "version": 2,
       "image": "images/zimtschnecken-skyr.jpg",
       "languages": {
         "de": "recipes/de/zimtschnecken-skyr.json",

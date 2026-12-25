@@ -1,6 +1,6 @@
 {
   "id": "zimtschnecken-skyr",
-  "version": 1,
+  "version": 2,
   "title": "Cinnamon snail skyr",
   "summary": "Protein-rich breakfast with a cinnamon note",
   "emoji": "🍥",
@@ -107,6 +107,9 @@
           "ingredient": 1
         },
         {
+          "ingredient": 6
+        },
+        {
           "ingredient": 4
         },
         {
@@ -132,16 +135,7 @@
       "text": "Top with apple, oatmeal and caramelized walnuts.",
       "ingredients": [
         {
-          "ingredient": 1
-        },
-        {
           "ingredient": 2
-        },
-        {
-          "ingredient": 3
-        },
-        {
-          "ingredient": 0
         }
       ]
     }

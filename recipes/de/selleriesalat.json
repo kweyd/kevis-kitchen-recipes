@@ -1,0 +1,225 @@
+{
+  "id": "selleriesalat",
+  "version": 1,
+  "title": "Selleriesalat",
+  "summary": "Stangenselleriesalat mit Äpfeln, Karotten, Zwiebel, Walnüssen und Honig-Senf-Dressing.",
+  "emoji": "🍲",
+  "servings": 2,
+  "prepMinutes": 50,
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 375,
+    "protein": 7,
+    "fat": 28,
+    "carbs": 23
+  },
+  "ingredients": [
+    {
+      "name": "Staudensellerie",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 5,
+      "diet": "plant",
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "name": "Apfel",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [],
+      "note": "Süß-säuerlich, z. B. Wellant"
+    },
+    {
+      "name": "Karotten",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 5,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "piece",
+      "category": "produce",
+      "pantry": true,
+      "shelfLifeDays": 7,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Dijon-Senf",
+      "amount": 2,
+      "unit": "tbsp",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [
+        "mustard"
+      ]
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "tbsp",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Apfelessig",
+      "amount": 2,
+      "unit": "tbsp",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [
+        "sulphites",
+        "histamine"
+      ]
+    },
+    {
+      "name": "Honig",
+      "amount": 1,
+      "unit": "tsp",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "animal",
+      "allergens": [],
+      "note": "Optional"
+    },
+    {
+      "name": "Walnusskerne",
+      "amount": 50,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [
+        "nuts",
+        "histamine"
+      ]
+    },
+    {
+      "name": "Salz",
+      "unit": "to taste",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Pfeffer",
+      "unit": "to taste",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Zitronensaft",
+      "unit": "to taste",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 7,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Bei Bedarf die festen Fasern vom Stangensellerie abziehen. Sellerie in kleine Stücke schneiden.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Apfel schälen und in dünne Scheiben schneiden.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
+    },
+    {
+      "text": "Karotten grob raspeln.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        }
+      ]
+    },
+    {
+      "text": "Zwiebel fein würfeln.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    },
+    {
+      "text": "Olivenöl, Dijon-Senf und Apfelessig verrühren. Nach Wunsch Honig zugeben und mit Salz, Pfeffer und Zitronensaft abschmecken.",
+      "ingredients": [
+        {
+          "ingredient": 5
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 6
+        },
+        {
+          "ingredient": 7
+        },
+        {
+          "ingredient": 9
+        },
+        {
+          "ingredient": 10
+        },
+        {
+          "ingredient": 11
+        }
+      ]
+    },
+    {
+      "text": "Walnusskerne 7 Minuten bei 90 °C in der Heißluftfritteuse rösten.",
+      "ingredients": [
+        {
+          "ingredient": 8
+        }
+      ],
+      "timerMinutes": 7
+    },
+    {
+      "text": "Gemüse und Apfel mit der Vinaigrette in einer Schüssel vermengen."
+    },
+    {
+      "text": "Die gerösteten Walnusskerne darübergeben und den Salat mindestens 30 Minuten kalt stellen.",
+      "timerMinutes": 30
+    }
+  ]
+}

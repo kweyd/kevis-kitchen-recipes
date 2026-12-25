@@ -1,6 +1,6 @@
 {
   "id": "kiwi-knusper-skyr",
-  "version": 1,
+  "version": 2,
   "title": "Kiwi crunch skyr",
   "summary": "Get proteins and vitamins into you",
   "emoji": "🥝",
@@ -83,9 +83,6 @@
       "ingredients": [
         {
           "ingredient": 0
-        },
-        {
-          "ingredient": 1
         },
         {
           "ingredient": 2

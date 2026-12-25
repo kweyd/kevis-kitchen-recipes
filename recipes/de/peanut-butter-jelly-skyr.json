@@ -1,6 +1,6 @@
 {
   "id": "peanut-butter-jelly-skyr",
-  "version": 1,
+  "version": 2,
   "title": "Peanut-Butter-Jelly-Skyr",
   "summary": "Peanut Butter Jelly Time",
   "emoji": "🥜",
@@ -78,9 +78,6 @@
       "ingredients": [
         {
           "ingredient": 0
-        },
-        {
-          "ingredient": 1
         },
         {
           "ingredient": 2

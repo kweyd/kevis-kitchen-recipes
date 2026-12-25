@@ -1,6 +1,6 @@
 {
   "id": "tiramisu-overnight-oats",
-  "version": 1,
+  "version": 2,
   "title": "Tiramisu-Overnight-Oats",
   "summary": "Protein Tiramisu",
   "emoji": "🧁",
@@ -89,9 +89,6 @@
       "ingredients": [
         {
           "ingredient": 0
-        },
-        {
-          "ingredient": 1
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "id": "zimtschnecken-skyr",
-  "version": 1,
+  "version": 2,
   "title": "Zimtschnecken-Skyr",
   "summary": "Proteinreiches Frühstück mit einer Zimtnote",
   "emoji": "🍥",
@@ -107,6 +107,9 @@
           "ingredient": 1
         },
         {
+          "ingredient": 6
+        },
+        {
           "ingredient": 4
         },
         {
@@ -132,16 +135,7 @@
       "text": "Apfel, Haferflocken und karamellisierte Walnüsse darübergeben.",
       "ingredients": [
         {
-          "ingredient": 1
-        },
-        {
           "ingredient": 2
-        },
-        {
-          "ingredient": 3
-        },
-        {
-          "ingredient": 0
         }
       ]
     }

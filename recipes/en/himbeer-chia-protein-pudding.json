@@ -1,6 +1,6 @@
 {
   "id": "himbeer-chia-protein-pudding",
-  "version": 1,
+  "version": 2,
   "title": "Raspberry chia protein pudding",
   "summary": "Put sweet protein in the throat",
   "emoji": "🍮",
@@ -114,7 +114,7 @@
           "ingredient": 2
         },
         {
-          "ingredient": 0
+          "ingredient": 3
         }
       ]
     }
