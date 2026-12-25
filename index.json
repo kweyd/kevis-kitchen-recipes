@@ -839,6 +839,14 @@
       }
     },
     {
+      "id": "selleriesalat",
+      "version": 1,
+      "image": "images/selleriesalat.jpg",
+      "languages": {
+        "de": "recipes/de/selleriesalat.json"
+      }
+    },
+    {
       "id": "shiitake-schoko-risotto",
       "version": 2,
       "image": "images/shiitake-schoko-risotto.jpg",
