@@ -1,0 +1,188 @@
+{
+  "id": "selleriesalat",
+  "version": 1,
+  "title": "Selleriesalat",
+  "summary": "Stangensellerie-Salat mit Honig-Senf-Dressing, Zwiebel, Äpfel & Wallnuss",
+  "emoji": "🍲",
+  "servings": 2,
+  "prepMinutes": 20,
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 375,
+    "protein": 7,
+    "fat": 28,
+    "carbs": 23
+  },
+  "ingredients": [
+    {
+      "name": "Staudensellerie",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 5,
+      "diet": "plant",
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "name": "Äpfel [süss/sauer] Beispiel Wellant",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Karotten",
+      "amount": 150,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 5,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "piece",
+      "category": "produce",
+      "pantry": false,
+      "shelfLifeDays": 7,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Dijon Senf",
+      "amount": 2,
+      "unit": "tbsp",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [
+        "mustard"
+      ]
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "tbsp",
+      "category": "spices",
+      "pantry": false,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Apfelessig",
+      "amount": 2,
+      "unit": "tbsp",
+      "category": "produce",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [
+        "sulphites",
+        "histamine"
+      ]
+    },
+    {
+      "name": "Honig [wem Sellerie allein etwas zu herb ist]",
+      "amount": 1,
+      "unit": "tsp",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "animal",
+      "allergens": [
+        "celery"
+      ]
+    },
+    {
+      "name": "Wallnuss - ohne halbieren sich die Kalorien",
+      "amount": 50,
+      "unit": "g",
+      "category": "drinks",
+      "pantry": false,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Salz Pfeffer",
+      "unit": "to taste",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "ZitronensaftSalat",
+      "unit": "to taste",
+      "category": "produce",
+      "pantry": true,
+      "shelfLifeDays": 7,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Sellerie schälen [nur wenn Schale fest ist]",
+      "ingredients": [
+        {
+          "ingredient": 0
+        }
+      ]
+    },
+    {
+      "text": "Stangensellerie in kleine Stücke schneiden"
+    },
+    {
+      "text": "Äpfel schälen und in dünne Stücke/Scheiben schneiden"
+    },
+    {
+      "text": "Karotten grob raspeln"
+    },
+    {
+      "text": "Zwiebel fein würfeln"
+    },
+    {
+      "text": "Vinaigrette anrühren",
+      "ingredients": [
+        {
+          "ingredient": 5
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 9
+        },
+        {
+          "ingredient": 7
+        }
+      ]
+    },
+    {
+      "text": "Wallnuss im Airfryer rösten 90 Grad 7 Minuten",
+      "timerMinutes": 7
+    },
+    {
+      "text": "Gemüse, Obst & Vinaigrette in Schüssel verrrühren"
+    },
+    {
+      "text": "Salat mit Wallnuss toppen und min. 30 Minuten kalt stellen."
+    }
+  ]
+}
