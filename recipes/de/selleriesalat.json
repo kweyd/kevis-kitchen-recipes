@@ -2,10 +2,10 @@
   "id": "selleriesalat",
   "version": 1,
   "title": "Selleriesalat",
-  "summary": "Stangensellerie-Salat mit Honig-Senf-Dressing, Zwiebel, Äpfel & Wallnuss",
+  "summary": "Stangenselleriesalat mit Äpfeln, Karotten, Zwiebel, Walnüssen und Honig-Senf-Dressing.",
   "emoji": "🍲",
   "servings": 2,
-  "prepMinutes": 20,
+  "prepMinutes": 50,
   "tags": [],
   "author": "Kevi's Kitchen Community",
   "license": "CC0-1.0",
@@ -29,14 +29,15 @@
       ]
     },
     {
-      "name": "Äpfel [süss/sauer] Beispiel Wellant",
+      "name": "Apfel",
       "amount": 150,
       "unit": "g",
       "category": "produce",
       "pantry": false,
       "shelfLifeDays": 0,
       "diet": "plant",
-      "allergens": []
+      "allergens": [],
+      "note": "Süß-säuerlich, z. B. Wellant"
     },
     {
       "name": "Karotten",
@@ -53,13 +54,13 @@
       "amount": 1,
       "unit": "piece",
       "category": "produce",
-      "pantry": false,
+      "pantry": true,
       "shelfLifeDays": 7,
       "diet": "plant",
       "allergens": []
     },
     {
-      "name": "Dijon Senf",
+      "name": "Dijon-Senf",
       "amount": 2,
       "unit": "tbsp",
       "category": "spices",
@@ -75,7 +76,7 @@
       "amount": 2,
       "unit": "tbsp",
       "category": "spices",
-      "pantry": false,
+      "pantry": true,
       "shelfLifeDays": 0,
       "diet": "plant",
       "allergens": []
@@ -84,7 +85,7 @@
       "name": "Apfelessig",
       "amount": 2,
       "unit": "tbsp",
-      "category": "produce",
+      "category": "spices",
       "pantry": true,
       "shelfLifeDays": 0,
       "diet": "plant",
@@ -94,31 +95,31 @@
       ]
     },
     {
-      "name": "Honig [wem Sellerie allein etwas zu herb ist]",
+      "name": "Honig",
       "amount": 1,
       "unit": "tsp",
       "category": "spices",
       "pantry": true,
       "shelfLifeDays": 0,
       "diet": "animal",
-      "allergens": [
-        "celery"
-      ]
+      "allergens": [],
+      "note": "Optional"
     },
     {
-      "name": "Wallnuss - ohne halbieren sich die Kalorien",
+      "name": "Walnusskerne",
       "amount": 50,
       "unit": "g",
-      "category": "drinks",
+      "category": "baking",
       "pantry": false,
       "shelfLifeDays": 0,
       "diet": "plant",
       "allergens": [
+        "nuts",
         "histamine"
       ]
     },
     {
-      "name": "Salz Pfeffer",
+      "name": "Salz",
       "unit": "to taste",
       "category": "spices",
       "pantry": true,
@@ -127,9 +128,18 @@
       "allergens": []
     },
     {
-      "name": "ZitronensaftSalat",
+      "name": "Pfeffer",
       "unit": "to taste",
-      "category": "produce",
+      "category": "spices",
+      "pantry": true,
+      "shelfLifeDays": 0,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Zitronensaft",
+      "unit": "to taste",
+      "category": "spices",
       "pantry": true,
       "shelfLifeDays": 7,
       "diet": "plant",
@@ -138,7 +148,7 @@
   ],
   "steps": [
     {
-      "text": "Sellerie schälen [nur wenn Schale fest ist]",
+      "text": "Bei Bedarf die festen Fasern vom Stangensellerie abziehen. Sellerie in kleine Stücke schneiden.",
       "ingredients": [
         {
           "ingredient": 0
@@ -146,19 +156,31 @@
       ]
     },
     {
-      "text": "Stangensellerie in kleine Stücke schneiden"
+      "text": "Apfel schälen und in dünne Scheiben schneiden.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        }
+      ]
     },
     {
-      "text": "Äpfel schälen und in dünne Stücke/Scheiben schneiden"
+      "text": "Karotten grob raspeln.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        }
+      ]
     },
     {
-      "text": "Karotten grob raspeln"
+      "text": "Zwiebel fein würfeln.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
     },
     {
-      "text": "Zwiebel fein würfeln"
-    },
-    {
-      "text": "Vinaigrette anrühren",
+      "text": "Olivenöl, Dijon-Senf und Apfelessig verrühren. Nach Wunsch Honig zugeben und mit Salz, Pfeffer und Zitronensaft abschmecken.",
       "ingredients": [
         {
           "ingredient": 5
@@ -167,22 +189,37 @@
           "ingredient": 4
         },
         {
-          "ingredient": 9
+          "ingredient": 6
         },
         {
           "ingredient": 7
+        },
+        {
+          "ingredient": 9
+        },
+        {
+          "ingredient": 10
+        },
+        {
+          "ingredient": 11
         }
       ]
     },
     {
-      "text": "Wallnuss im Airfryer rösten 90 Grad 7 Minuten",
+      "text": "Walnusskerne 7 Minuten bei 90 °C in der Heißluftfritteuse rösten.",
+      "ingredients": [
+        {
+          "ingredient": 8
+        }
+      ],
       "timerMinutes": 7
     },
     {
-      "text": "Gemüse, Obst & Vinaigrette in Schüssel verrrühren"
+      "text": "Gemüse und Apfel mit der Vinaigrette in einer Schüssel vermengen."
     },
     {
-      "text": "Salat mit Wallnuss toppen und min. 30 Minuten kalt stellen."
+      "text": "Die gerösteten Walnusskerne darübergeben und den Salat mindestens 30 Minuten kalt stellen.",
+      "timerMinutes": 30
     }
   ]
 }
