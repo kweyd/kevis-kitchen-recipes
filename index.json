@@ -2,6 +2,15 @@
   "version": 2,
   "recipes": [
     {
+      "id": "apfel-quark-puffer",
+      "version": 1,
+      "image": "images/apfel-quark-puffer.jpg",
+      "languages": {
+        "de": "recipes/de/apfel-quark-puffer.json",
+        "en": "recipes/en/apfel-quark-puffer.json"
+      }
+    },
+    {
       "id": "apfel-zimt-overnight-oats",
       "version": 2,
       "image": "images/apfel-zimt-overnight-oats.jpg",
