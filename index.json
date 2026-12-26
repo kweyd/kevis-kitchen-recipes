@@ -982,6 +982,15 @@
       }
     },
     {
+      "id": "warmes-protein-porridge",
+      "version": 1,
+      "image": "images/warmes-protein-porridge.jpg",
+      "languages": {
+        "de": "recipes/de/warmes-protein-porridge.json",
+        "en": "recipes/en/warmes-protein-porridge.json"
+      }
+    },
+    {
       "id": "wikinger-topf",
       "version": 2,
       "image": "images/wikinger-topf.jpg",
