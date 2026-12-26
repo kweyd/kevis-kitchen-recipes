@@ -1,0 +1,144 @@
+{
+  "id": "magerquark-protein-pancakes",
+  "version": 1,
+  "title": "Magerquark-Protein-Pancakes",
+  "summary": "Mag er Quark oder nicht",
+  "emoji": "🥞",
+  "servings": 1,
+  "prepMinutes": 20,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 340,
+    "protein": 30,
+    "fat": 11,
+    "carbs": 30
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "piece",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "name": "Hafermehl",
+      "amount": 25,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "alternatives": [
+        {
+          "name": "Glutenfreies Mehl",
+          "amount": 25,
+          "unit": "g",
+          "category": "baking",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Erdbeeren",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Rapsöl",
+      "amount": 3,
+      "unit": "g",
+      "category": "spices",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Backpulver",
+      "amount": 3,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 3,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Quark, Ei, Hafermehl und Backpulver verrühren.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 5
+        }
+      ]
+    },
+    {
+      "text": "Öl in einer beschichteten Pfanne verteilen.",
+      "ingredients": [
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Kleine Pancakes bei mittlerer Hitze von beiden Seiten ausbacken."
+    },
+    {
+      "text": "Mit Erdbeeren und Ahornsirup servieren.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 6
+        }
+      ]
+    }
+  ]
+}

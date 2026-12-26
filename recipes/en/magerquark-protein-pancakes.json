@@ -1,0 +1,144 @@
+{
+  "id": "magerquark-protein-pancakes",
+  "version": 1,
+  "title": "Low-fat cottage cheese protein pancakes",
+  "summary": "Does he like quark or not?",
+  "emoji": "🥞",
+  "servings": 1,
+  "prepMinutes": 20,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 340,
+    "protein": 30,
+    "fat": 11,
+    "carbs": 30
+  },
+  "ingredients": [
+    {
+      "name": "Low-fat cottage cheese",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "egg",
+      "amount": 1,
+      "unit": "piece",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "name": "oatmeal",
+      "amount": 25,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "alternatives": [
+        {
+          "name": "Gluten-free flour",
+          "amount": 25,
+          "unit": "g",
+          "category": "baking",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Strawberries",
+      "amount": 80,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "rape oil",
+      "amount": 3,
+      "unit": "g",
+      "category": "spices",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Baking powder",
+      "amount": 3,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Maple syrup",
+      "amount": 3,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Mix quark, egg, oat flour and baking powder.",
+      "ingredients": [
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 5
+        }
+      ]
+    },
+    {
+      "text": "Spread oil in a coated pan.",
+      "ingredients": [
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Bake small pancakes at medium heat on both sides."
+    },
+    {
+      "text": "Serve with strawberries and maple syrup.",
+      "ingredients": [
+        {
+          "ingredient": 3
+        },
+        {
+          "ingredient": 6
+        }
+      ]
+    }
+  ]
+}
