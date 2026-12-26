@@ -587,6 +587,15 @@
       }
     },
     {
+      "id": "magerquark-protein-pancakes",
+      "version": 1,
+      "image": "images/magerquark-protein-pancakes.jpg",
+      "languages": {
+        "de": "recipes/de/magerquark-protein-pancakes.json",
+        "en": "recipes/en/magerquark-protein-pancakes.json"
+      }
+    },
+    {
       "id": "mais-lauch-risotto-mit-speck",
       "version": 2,
       "image": "images/mais-lauch-risotto-mit-speck.jpg",
