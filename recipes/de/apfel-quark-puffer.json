@@ -1,0 +1,141 @@
+{
+  "id": "apfel-quark-puffer",
+  "version": 1,
+  "title": "Apfel-Quark-Puffer",
+  "summary": "Das ist doch Quark",
+  "emoji": "🍎",
+  "servings": 1,
+  "prepMinutes": 20,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 360,
+    "protein": 28,
+    "fat": 11,
+    "carbs": 40
+  },
+  "ingredients": [
+    {
+      "name": "Magerquark",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ]
+    },
+    {
+      "name": "Apfel",
+      "amount": 100,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Ei",
+      "amount": 1,
+      "unit": "piece",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "eggs"
+      ]
+    },
+    {
+      "name": "Hafermehl",
+      "amount": 20,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "alternatives": [
+        {
+          "name": "Glutenfreies Mehl",
+          "amount": 20,
+          "unit": "g",
+          "category": "baking",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Rapsöl",
+      "amount": 3,
+      "unit": "g",
+      "category": "spices",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Beerenmix",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Ahornsirup",
+      "amount": 3,
+      "unit": "g",
+      "category": "other",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Apfel grob raspeln und mit Quark, Ei und Mehl vermischen.",
+      "ingredients": [
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 3
+        }
+      ]
+    },
+    {
+      "text": "Kleine Puffer in einer beschichteten Pfanne mit wenig Öl von beiden Seiten goldbraun braten.",
+      "ingredients": [
+        {
+          "ingredient": 4
+        }
+      ]
+    },
+    {
+      "text": "Mit Beeren und Ahornsirup servieren.",
+      "ingredients": [
+        {
+          "ingredient": 5
+        },
+        {
+          "ingredient": 6
+        }
+      ]
+    }
+  ]
+}
