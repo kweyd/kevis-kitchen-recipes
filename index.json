@@ -20,6 +20,15 @@
       }
     },
     {
+      "id": "baked-oats-mit-skyr",
+      "version": 1,
+      "image": "images/baked-oats-mit-skyr.jpg",
+      "languages": {
+        "de": "recipes/de/baked-oats-mit-skyr.json",
+        "en": "recipes/en/baked-oats-mit-skyr.json"
+      }
+    },
+    {
       "id": "beef-wellington",
       "version": 2,
       "image": "images/beef-wellington.jpg",
