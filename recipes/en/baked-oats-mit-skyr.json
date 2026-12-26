@@ -1,0 +1,135 @@
+{
+  "id": "baked-oats-mit-skyr",
+  "version": 1,
+  "title": "Baked oats with Skyr",
+  "summary": "Sweet protein-rich breakfast",
+  "emoji": "🫐",
+  "servings": 1,
+  "prepMinutes": 30,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 331,
+    "protein": 23,
+    "fat": 4,
+    "carbs": 48
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Vegan Skyr",
+          "amount": 150,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Oat flakes",
+      "amount": 35,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "alternatives": [
+        {
+          "name": "Gluten-free oatmeal flakes",
+          "amount": 35,
+          "unit": "g",
+          "category": "dryGoods",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "banana",
+      "amount": 60,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Bilberries",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Cocoa powder for baking",
+      "amount": 5,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Baking powder",
+      "amount": 5,
+      "unit": "g",
+      "category": "baking",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Press the banana and mix with Skyr, oatmeal flakes, cocoa and baking powder.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 5
+        }
+      ]
+    },
+    {
+      "text": "Pick the blueberries. Bake at 180 °C for about 20–25 minutes.",
+      "timerMinutes": 25,
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "baked-oats-mit-skyr",
+  "version": 1,
+  "title": "Baked Oats mit Skyr",
+  "summary": "Süßes proteinreiches Frühstück",
+  "emoji": "🫐",
+  "servings": 1,
+  "prepMinutes": 30,
+  "kind": "breakfast",
+  "tags": [],
+  "author": "Kevi's Kitchen Community",
+  "license": "CC0-1.0",
+  "nutritionPerServing": {
+    "kcal": 331,
+    "protein": 23,
+    "fat": 4,
+    "carbs": 48
+  },
+  "ingredients": [
+    {
+      "name": "Skyr",
+      "amount": 150,
+      "unit": "g",
+      "category": "dairy",
+      "pantry": false,
+      "diet": "animal",
+      "allergens": [
+        "milk",
+        "lactose"
+      ],
+      "alternatives": [
+        {
+          "name": "Veganer Skyr",
+          "amount": 150,
+          "unit": "g",
+          "category": "dairy",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 35,
+      "unit": "g",
+      "category": "dryGoods",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "gluten"
+      ],
+      "alternatives": [
+        {
+          "name": "Glutenfreie Haferflocken",
+          "amount": 35,
+          "unit": "g",
+          "category": "dryGoods",
+          "diet": "plant",
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "name": "Banane",
+      "amount": 60,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": []
+    },
+    {
+      "name": "Heidelbeeren",
+      "amount": 50,
+      "unit": "g",
+      "category": "produce",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Backkakao",
+      "amount": 5,
+      "unit": "g",
+      "category": "baking",
+      "pantry": false,
+      "diet": "plant",
+      "allergens": [
+        "histamine"
+      ]
+    },
+    {
+      "name": "Backpulver",
+      "amount": 5,
+      "unit": "g",
+      "category": "baking",
+      "pantry": true,
+      "diet": "plant",
+      "allergens": []
+    }
+  ],
+  "steps": [
+    {
+      "text": "Banane zerdrücken und mit Skyr, Haferflocken, Kakao und Backpulver vermengen.",
+      "ingredients": [
+        {
+          "ingredient": 2
+        },
+        {
+          "ingredient": 0
+        },
+        {
+          "ingredient": 1
+        },
+        {
+          "ingredient": 4
+        },
+        {
+          "ingredient": 5
+        }
+      ]
+    },
+    {
+      "text": "Heidelbeeren unterheben. Bei 180 °C etwa 20–25 Minuten backen.",
+      "timerMinutes": 25,
+      "ingredients": [
+        {
+          "ingredient": 3
+        }
+      ]
+    }
+  ]
+}
